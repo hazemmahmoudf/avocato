@@ -1,19 +1,23 @@
 {
-  "appTitle": "El Avocato",
-  "slogan": "The largest platform for certified lawyers in Egypt",
+  "appTitle": "Avocato",
+  "slogan": "Largest platform for certified lawyers in Egypt",
   "registerTitle": "Create Account",
   "registerSubtitle": "Sign up to get started",
   "name": "Name",
-  "enterName": "Enter First and Last name",
+  "enterName": "Enter first and last name",
   "emailAddress": "Email Address",
   "enterEmail": "Enter Email",
   "password": "Password",
-  "enterPassword": "Enter password",
+  "enterPassword": "Enter Password",
   "createAccount": "Create Account",
   "or": "OR",
   "signUpWith": "Sign up with",
+  "signInWith": "Sign In with",
   "google": "Google",
   "facebook": "Facebook",
   "alreadyHaveAccount": "Already have an account?",
-  "login": "Login"
+  "login": "Login",
+  "loginSubtitle": "Please sign in to continue",
+  "dontHaveAccount": "Don't have an account?",
+  "createAccountLink": "Create Account"
 }

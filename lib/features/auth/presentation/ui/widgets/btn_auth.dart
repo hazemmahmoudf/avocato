@@ -8,7 +8,7 @@ class BtnAuth extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       width: double.infinity,
-      height: 45.h,
+      height: 35.h,
       decoration: BoxDecoration(
         color:  Color(0xFFD4A017),
         borderRadius: BorderRadius.circular(8.r)

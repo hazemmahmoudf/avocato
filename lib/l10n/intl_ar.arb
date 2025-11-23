@@ -12,8 +12,12 @@
   "createAccount": "إنشاء حساب",
   "or": "أو",
   "signUpWith": "سجّل باستخدام",
+  "signInWith": "تسجيل الدخول باستخدام",
   "google": "جوجل",
   "facebook": "فيسبوك",
   "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
-  "login": "تسجيل الدخول"
+  "login": "تسجيل الدخول",
+  "loginSubtitle": "سجّل الدخول للمتابعة",
+  "dontHaveAccount": "ليس لديك حساب؟",
+  "createAccountLink": "إنشاء حساب"
 }

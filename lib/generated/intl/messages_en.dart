@@ -25,17 +25,24 @@ class MessageLookup extends MessageLookupByLibrary {
     "alreadyHaveAccount": MessageLookupByLibrary.simpleMessage(
       "Already have an account?",
     ),
-    "appTitle": MessageLookupByLibrary.simpleMessage("El Avocato"),
+    "appTitle": MessageLookupByLibrary.simpleMessage("Avocato"),
     "createAccount": MessageLookupByLibrary.simpleMessage("Create Account"),
+    "createAccountLink": MessageLookupByLibrary.simpleMessage("Create Account"),
+    "dontHaveAccount": MessageLookupByLibrary.simpleMessage(
+      "Don\'t have an account?",
+    ),
     "emailAddress": MessageLookupByLibrary.simpleMessage("Email Address"),
     "enterEmail": MessageLookupByLibrary.simpleMessage("Enter Email"),
     "enterName": MessageLookupByLibrary.simpleMessage(
-      "Enter First and Last name",
+      "Enter first and last name",
     ),
-    "enterPassword": MessageLookupByLibrary.simpleMessage("Enter password"),
+    "enterPassword": MessageLookupByLibrary.simpleMessage("Enter Password"),
     "facebook": MessageLookupByLibrary.simpleMessage("Facebook"),
     "google": MessageLookupByLibrary.simpleMessage("Google"),
     "login": MessageLookupByLibrary.simpleMessage("Login"),
+    "loginSubtitle": MessageLookupByLibrary.simpleMessage(
+      "Please sign in to continue",
+    ),
     "name": MessageLookupByLibrary.simpleMessage("Name"),
     "or": MessageLookupByLibrary.simpleMessage("OR"),
     "password": MessageLookupByLibrary.simpleMessage("Password"),
@@ -43,9 +50,10 @@ class MessageLookup extends MessageLookupByLibrary {
       "Sign up to get started",
     ),
     "registerTitle": MessageLookupByLibrary.simpleMessage("Create Account"),
+    "signInWith": MessageLookupByLibrary.simpleMessage("Sign In with"),
     "signUpWith": MessageLookupByLibrary.simpleMessage("Sign up with"),
     "slogan": MessageLookupByLibrary.simpleMessage(
-      "The largest platform for certified lawyers in Egypt",
+      "Largest platform for certified lawyers in Egypt",
     ),
   };
 }

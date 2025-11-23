@@ -19,6 +19,7 @@ dependencies:
   # Localization
   flutter_localizations:
     sdk: flutter
+  google_fonts: ^6.3.2
 
 dev_dependencies:
   flutter_test:

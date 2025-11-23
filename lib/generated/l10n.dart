@@ -54,15 +54,15 @@ class S {
     return Localizations.of<S>(context, S);
   }
 
-  /// `El Avocato`
+  /// `Avocato`
   String get appTitle {
-    return Intl.message('El Avocato', name: 'appTitle', desc: '', args: []);
+    return Intl.message('Avocato', name: 'appTitle', desc: '', args: []);
   }
 
-  /// `The largest platform for certified lawyers in Egypt`
+  /// `Largest platform for certified lawyers in Egypt`
   String get slogan {
     return Intl.message(
-      'The largest platform for certified lawyers in Egypt',
+      'Largest platform for certified lawyers in Egypt',
       name: 'slogan',
       desc: '',
       args: [],
@@ -94,10 +94,10 @@ class S {
     return Intl.message('Name', name: 'name', desc: '', args: []);
   }
 
-  /// `Enter First and Last name`
+  /// `Enter first and last name`
   String get enterName {
     return Intl.message(
-      'Enter First and Last name',
+      'Enter first and last name',
       name: 'enterName',
       desc: '',
       args: [],
@@ -124,10 +124,10 @@ class S {
     return Intl.message('Password', name: 'password', desc: '', args: []);
   }
 
-  /// `Enter password`
+  /// `Enter Password`
   String get enterPassword {
     return Intl.message(
-      'Enter password',
+      'Enter Password',
       name: 'enterPassword',
       desc: '',
       args: [],
@@ -154,6 +154,11 @@ class S {
     return Intl.message('Sign up with', name: 'signUpWith', desc: '', args: []);
   }
 
+  /// `Sign In with`
+  String get signInWith {
+    return Intl.message('Sign In with', name: 'signInWith', desc: '', args: []);
+  }
+
   /// `Google`
   String get google {
     return Intl.message('Google', name: 'google', desc: '', args: []);
@@ -177,6 +182,36 @@ class S {
   /// `Login`
   String get login {
     return Intl.message('Login', name: 'login', desc: '', args: []);
+  }
+
+  /// `Please sign in to continue`
+  String get loginSubtitle {
+    return Intl.message(
+      'Please sign in to continue',
+      name: 'loginSubtitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Don't have an account?`
+  String get dontHaveAccount {
+    return Intl.message(
+      'Don\'t have an account?',
+      name: 'dontHaveAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Create Account`
+  String get createAccountLink {
+    return Intl.message(
+      'Create Account',
+      name: 'createAccountLink',
+      desc: '',
+      args: [],
+    );
   }
 }
 

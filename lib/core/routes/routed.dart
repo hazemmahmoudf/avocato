@@ -1,4 +1,5 @@
 import 'package:el_avocato/core/routes/app_route.dart';
+import 'package:el_avocato/features/auth/presentation/ui/screens/login_screens.dart';
 import 'package:flutter/material.dart';
 import 'package:el_avocato/features/splash/splash_screen.dart';
 
@@ -11,6 +12,8 @@ class Routed {
         return MaterialPageRoute(builder: (_) => const SplashScreen());
       case AppRoute.register:
         return MaterialPageRoute(builder: (_) => const RegisterScreen());
+ case AppRoute.login:
+        return MaterialPageRoute(builder: (_) => const LoginScreens());
 
       default:
         return MaterialPageRoute(

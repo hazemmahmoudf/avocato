@@ -3,8 +3,6 @@ import 'package:el_avocato/core/routes/app_route.dart';
 import 'package:el_avocato/core/utils/extensions/context_extension.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:el_avocato/features/home/presentation/ui/home_screen.dart';
-
 import '../../generated/l10n.dart';
 
 class SplashScreen extends StatefulWidget {

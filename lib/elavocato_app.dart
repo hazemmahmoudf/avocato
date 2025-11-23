@@ -5,7 +5,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'features/splash/splash_screen.dart';
 import 'generated/l10n.dart';
-
+import 'package:google_fonts/google_fonts.dart';
 
 class ElavocatoApp extends StatelessWidget {
   const ElavocatoApp({super.key});
@@ -33,7 +33,11 @@ class ElavocatoApp extends StatelessWidget {
         theme: ThemeData(
           primarySwatch: Colors.green,
           scaffoldBackgroundColor: Colors.white,
+          textTheme: GoogleFonts.tajawalTextTheme(
+            Theme.of(context).textTheme,
+          ),
         ),
+
 
       );}
     );

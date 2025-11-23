@@ -27,6 +27,8 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "appTitle": MessageLookupByLibrary.simpleMessage("الافوكاتو"),
     "createAccount": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "createAccountLink": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "dontHaveAccount": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "emailAddress": MessageLookupByLibrary.simpleMessage("البريد الإلكتروني"),
     "enterEmail": MessageLookupByLibrary.simpleMessage(
       "أدخل البريد الإلكتروني",
@@ -38,11 +40,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "facebook": MessageLookupByLibrary.simpleMessage("فيسبوك"),
     "google": MessageLookupByLibrary.simpleMessage("جوجل"),
     "login": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+    "loginSubtitle": MessageLookupByLibrary.simpleMessage(
+      "سجّل الدخول للمتابعة",
+    ),
     "name": MessageLookupByLibrary.simpleMessage("الاسم"),
     "or": MessageLookupByLibrary.simpleMessage("أو"),
     "password": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
     "registerSubtitle": MessageLookupByLibrary.simpleMessage("سجّل للبدء"),
     "registerTitle": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "signInWith": MessageLookupByLibrary.simpleMessage("تسجيل الدخول باستخدام"),
     "signUpWith": MessageLookupByLibrary.simpleMessage("سجّل باستخدام"),
     "slogan": MessageLookupByLibrary.simpleMessage(
       "أكبر منصة للمحامين المعتمدين في مصر",
