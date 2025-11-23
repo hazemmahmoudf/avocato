@@ -1,7 +1,11 @@
 import 'dart:async';
+import 'package:el_avocato/core/routes/app_route.dart';
+import 'package:el_avocato/core/utils/extensions/context_extension.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:el_avocato/features/wellcome/presentation/ui/home_screen.dart';
+import 'package:el_avocato/features/home/presentation/ui/home_screen.dart';
+
+import '../../generated/l10n.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -20,29 +24,21 @@ class _SplashScreenState extends State<SplashScreen>
   void initState() {
     super.initState();
 
-    // AnimationController
-    _controller =
-        AnimationController(vsync: this, duration: const Duration(milliseconds: 800));
+    _controller = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 800),
+    );
 
-    // Fade In
     _fadeAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(_controller);
 
-    // Scale Up
     _scaleAnimation = Tween<double>(begin: 0.8, end: 1.0).animate(
       CurvedAnimation(parent: _controller, curve: Curves.easeOut),
     );
 
-    // بدء الأنيميشن
     _controller.forward();
 
-    // الانتقال بعد 2 ثانية
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      Future.delayed(const Duration(seconds: 3), () {
-        Navigator.pushReplacement(
-          context,
-          MaterialPageRoute(builder: (context) => const HomeScreen()),
-        );
-      });
+    Future.delayed(const Duration(seconds: 3), () {
+      context.pushNamedAndRemoveUntil(AppRoute.register);
     });
   }
 
@@ -54,13 +50,14 @@ class _SplashScreenState extends State<SplashScreen>
 
   @override
   Widget build(BuildContext context) {
-    return ScreenUtilInit(
-      builder: (context, child) => Scaffold(
-        body: Center(
-          child: FadeTransition(
-            opacity: _fadeAnimation,
-            child: ScaleTransition(
-              scale: _scaleAnimation,
+    return Scaffold(
+      body: Center(
+        child: FadeTransition(
+          opacity: _fadeAnimation,
+          child: ScaleTransition(
+            scale: _scaleAnimation,
+            child: Padding(
+              padding:  EdgeInsets.symmetric(horizontal: 16.w),
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -70,17 +67,17 @@ class _SplashScreenState extends State<SplashScreen>
                   ),
                   SizedBox(height: 20.h),
                   Text(
-                    "الافوكاتو",
+                    S.of(context).appTitle,
                     style: TextStyle(
-                      fontSize: 30.sp,
+                      fontSize: 24.sp,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
                   SizedBox(height: 10.h),
                   Text(
-                    "اكبر منصه للمحامين المعتمدين في مصر",
+                    S.of(context).slogan,
                     style: TextStyle(
-                      fontSize: 18.sp,
+                      fontSize: 14.sp,
                       color: Colors.black54,
                     ),
                   ),
@@ -90,7 +87,6 @@ class _SplashScreenState extends State<SplashScreen>
           ),
         ),
       ),
-      designSize: const Size(360, 690),
     );
   }
 }

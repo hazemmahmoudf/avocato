@@ -1,0 +1,19 @@
+{
+  "appTitle": "الافوكاتو",
+  "slogan": "أكبر منصة للمحامين المعتمدين في مصر",
+  "registerTitle": "إنشاء حساب",
+  "registerSubtitle": "سجّل للبدء",
+  "name": "الاسم",
+  "enterName": "أدخل الاسم الأول والأخير",
+  "emailAddress": "البريد الإلكتروني",
+  "enterEmail": "أدخل البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "enterPassword": "أدخل كلمة المرور",
+  "createAccount": "إنشاء حساب",
+  "or": "أو",
+  "signUpWith": "سجّل باستخدام",
+  "google": "جوجل",
+  "facebook": "فيسبوك",
+  "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+  "login": "تسجيل الدخول"
+}
