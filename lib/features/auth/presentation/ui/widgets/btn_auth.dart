@@ -1,3 +1,4 @@
+import 'package:el_avocato/core/theme/app_colors.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -10,7 +11,7 @@ class BtnAuth extends StatelessWidget {
       width: double.infinity,
       height: 35.h,
       decoration: BoxDecoration(
-        color:  Color(0xFFD4A017),
+        color:  AppColors.primaryColor,
         borderRadius: BorderRadius.circular(8.r)
       ),
       child: Center(

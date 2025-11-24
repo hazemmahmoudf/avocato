@@ -1,23 +1,55 @@
 {
   "appTitle": "الافوكاتو",
   "slogan": "أكبر منصة للمحامين المعتمدين في مصر",
+
   "registerTitle": "إنشاء حساب",
   "registerSubtitle": "سجّل للبدء",
+
   "name": "الاسم",
   "enterName": "أدخل الاسم الأول والأخير",
+
   "emailAddress": "البريد الإلكتروني",
   "enterEmail": "أدخل البريد الإلكتروني",
+
   "password": "كلمة المرور",
   "enterPassword": "أدخل كلمة المرور",
+
   "createAccount": "إنشاء حساب",
   "or": "أو",
+
   "signUpWith": "سجّل باستخدام",
   "signInWith": "تسجيل الدخول باستخدام",
+
   "google": "جوجل",
   "facebook": "فيسبوك",
+
   "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
   "login": "تسجيل الدخول",
   "loginSubtitle": "سجّل الدخول للمتابعة",
+
   "dontHaveAccount": "ليس لديك حساب؟",
-  "createAccountLink": "إنشاء حساب"
+  "createAccountLink": "إنشاء حساب",
+
+  "home": "الرئيسية",
+  "myReservations": "حجوزاتي",
+  "profile": "الملف الشخصي",
+
+  "searchHint": "ابحث عن محامٍ أو قضية...",
+  "categoriesAll": "الكل",
+  "categoriesFamily": "قضايا الأسرة",
+  "categoriesCriminal": "القضايا الجنائية",
+  "categoriesCorporate": "القضايا التجارية",
+  "categoriesCivil": "القضايا المدنية",
+  "categoriesCompensation": "قضايا التعويضات",
+  "categoriesLabor": "قضايا العمل",
+
+  "civilCriminalCommercial": "مدني • جنائي • تجاري",
+  "lawyerDescription": "محامٍ متمرس متخصص في القانون المدني والجنائي والتجاري مع أكثر من 15 سنة خبرة",
+  "viewProfile": "عرض الملف الشخصي",
+  "welcome": "مرحبا بعودتك"
+  ,  "editProfile": "تعديل الملف الشخصي",
+  "language": "اللغة",
+  "logout": "تسجيل الخروج",
+  "english": "انجليزي",
+  "arabic": "عربي"
 }

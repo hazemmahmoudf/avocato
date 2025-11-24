@@ -3,7 +3,6 @@ import 'package:el_avocato/core/routes/routed.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'features/splash/splash_screen.dart';
 import 'generated/l10n.dart';
 import 'package:google_fonts/google_fonts.dart';
 

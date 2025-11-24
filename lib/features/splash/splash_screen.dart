@@ -36,7 +36,7 @@ class _SplashScreenState extends State<SplashScreen>
     _controller.forward();
 
     Future.delayed(const Duration(seconds: 3), () {
-      context.pushNamedAndRemoveUntil(AppRoute.register);
+      context.pushNamedAndRemoveUntil(AppRoute.mainLayout);
     });
   }
 

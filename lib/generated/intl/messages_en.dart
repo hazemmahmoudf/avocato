@@ -25,35 +25,67 @@ class MessageLookup extends MessageLookupByLibrary {
     "alreadyHaveAccount": MessageLookupByLibrary.simpleMessage(
       "Already have an account?",
     ),
-    "appTitle": MessageLookupByLibrary.simpleMessage("Avocato"),
+    "appTitle": MessageLookupByLibrary.simpleMessage("El Avocato"),
+    "arabic": MessageLookupByLibrary.simpleMessage("AR"),
+    "categoriesAll": MessageLookupByLibrary.simpleMessage("All"),
+    "categoriesCivil": MessageLookupByLibrary.simpleMessage("Civil Cases"),
+    "categoriesCompensation": MessageLookupByLibrary.simpleMessage(
+      "Compensation Cases",
+    ),
+    "categoriesCorporate": MessageLookupByLibrary.simpleMessage(
+      "Corporate Cases",
+    ),
+    "categoriesCriminal": MessageLookupByLibrary.simpleMessage(
+      "Criminal Cases",
+    ),
+    "categoriesFamily": MessageLookupByLibrary.simpleMessage("Family Cases"),
+    "categoriesLabor": MessageLookupByLibrary.simpleMessage("Labor Cases"),
+    "civilCriminalCommercial": MessageLookupByLibrary.simpleMessage(
+      "Civil • Criminal • Commercial",
+    ),
     "createAccount": MessageLookupByLibrary.simpleMessage("Create Account"),
     "createAccountLink": MessageLookupByLibrary.simpleMessage("Create Account"),
     "dontHaveAccount": MessageLookupByLibrary.simpleMessage(
       "Don\'t have an account?",
     ),
+    "editProfile": MessageLookupByLibrary.simpleMessage("Edit Profile"),
     "emailAddress": MessageLookupByLibrary.simpleMessage("Email Address"),
-    "enterEmail": MessageLookupByLibrary.simpleMessage("Enter Email"),
+    "english": MessageLookupByLibrary.simpleMessage("EN"),
+    "enterEmail": MessageLookupByLibrary.simpleMessage("Enter email address"),
     "enterName": MessageLookupByLibrary.simpleMessage(
       "Enter first and last name",
     ),
-    "enterPassword": MessageLookupByLibrary.simpleMessage("Enter Password"),
+    "enterPassword": MessageLookupByLibrary.simpleMessage("Enter password"),
     "facebook": MessageLookupByLibrary.simpleMessage("Facebook"),
     "google": MessageLookupByLibrary.simpleMessage("Google"),
+    "home": MessageLookupByLibrary.simpleMessage("Home"),
+    "language": MessageLookupByLibrary.simpleMessage("Language"),
+    "lawyerDescription": MessageLookupByLibrary.simpleMessage(
+      "Experienced lawyer specializing in civil, criminal, and commercial law with over 15 years of practice",
+    ),
     "login": MessageLookupByLibrary.simpleMessage("Login"),
     "loginSubtitle": MessageLookupByLibrary.simpleMessage(
-      "Please sign in to continue",
+      "Sign in to continue",
     ),
+    "logout": MessageLookupByLibrary.simpleMessage("Logout"),
+    "myReservations": MessageLookupByLibrary.simpleMessage("My Reservations"),
     "name": MessageLookupByLibrary.simpleMessage("Name"),
-    "or": MessageLookupByLibrary.simpleMessage("OR"),
+    "or": MessageLookupByLibrary.simpleMessage("Or"),
     "password": MessageLookupByLibrary.simpleMessage("Password"),
+    "profile": MessageLookupByLibrary.simpleMessage("Profile"),
     "registerSubtitle": MessageLookupByLibrary.simpleMessage(
       "Sign up to get started",
     ),
     "registerTitle": MessageLookupByLibrary.simpleMessage("Create Account"),
-    "signInWith": MessageLookupByLibrary.simpleMessage("Sign In with"),
+    "searchHint": MessageLookupByLibrary.simpleMessage(
+      "Search for a lawyer or case...",
+    ),
+    "signInWith": MessageLookupByLibrary.simpleMessage("Sign in with"),
     "signUpWith": MessageLookupByLibrary.simpleMessage("Sign up with"),
     "slogan": MessageLookupByLibrary.simpleMessage(
-      "Largest platform for certified lawyers in Egypt",
+      "The largest platform for certified lawyers in Egypt",
     ),
+    "viewProfile": MessageLookupByLibrary.simpleMessage("View Profile"),
+    "welcome": MessageLookupByLibrary.simpleMessage("Welcome back,"),
   };
 }

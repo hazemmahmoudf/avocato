@@ -2,8 +2,6 @@ import 'package:el_avocato/core/utils/extensions/context_extension.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import '../../../../../core/routes/app_route.dart';
-import '../../../../../generated/l10n.dart';
 class FooterAuth extends StatelessWidget {
   const FooterAuth({super.key, required this.hasAccountQuestion, required this.actionButtonText, required this.authRoute});
   final String hasAccountQuestion;

@@ -1,23 +1,55 @@
 {
-  "appTitle": "Avocato",
-  "slogan": "Largest platform for certified lawyers in Egypt",
+  "appTitle": "El Avocato",
+  "slogan": "The largest platform for certified lawyers in Egypt",
+
   "registerTitle": "Create Account",
   "registerSubtitle": "Sign up to get started",
+
   "name": "Name",
   "enterName": "Enter first and last name",
+
   "emailAddress": "Email Address",
-  "enterEmail": "Enter Email",
+  "enterEmail": "Enter email address",
+
   "password": "Password",
-  "enterPassword": "Enter Password",
+  "enterPassword": "Enter password",
+
   "createAccount": "Create Account",
-  "or": "OR",
+  "or": "Or",
+
   "signUpWith": "Sign up with",
-  "signInWith": "Sign In with",
+  "signInWith": "Sign in with",
+
   "google": "Google",
   "facebook": "Facebook",
+
   "alreadyHaveAccount": "Already have an account?",
   "login": "Login",
-  "loginSubtitle": "Please sign in to continue",
+  "loginSubtitle": "Sign in to continue",
+
   "dontHaveAccount": "Don't have an account?",
-  "createAccountLink": "Create Account"
+  "createAccountLink": "Create Account",
+
+  "home": "Home",
+  "myReservations": "My Reservations",
+  "profile": "Profile",
+
+  "searchHint": "Search for a lawyer or case...",
+  "categoriesAll": "All",
+  "categoriesFamily": "Family Cases",
+  "categoriesCriminal": "Criminal Cases",
+  "categoriesCorporate": "Corporate Cases",
+  "categoriesCivil": "Civil Cases",
+  "categoriesCompensation": "Compensation Cases",
+  "categoriesLabor": "Labor Cases",
+
+  "civilCriminalCommercial": "Civil • Criminal • Commercial",
+  "lawyerDescription": "Experienced lawyer specializing in civil, criminal, and commercial law with over 15 years of practice",
+  "viewProfile": "View Profile",
+  "welcome": "Welcome back,",
+    "editProfile": "Edit Profile",
+  "language": "Language",
+  "logout": "Logout",
+  "english": "EN",
+  "arabic": "AR"
 }

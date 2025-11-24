@@ -54,15 +54,15 @@ class S {
     return Localizations.of<S>(context, S);
   }
 
-  /// `Avocato`
+  /// `El Avocato`
   String get appTitle {
-    return Intl.message('Avocato', name: 'appTitle', desc: '', args: []);
+    return Intl.message('El Avocato', name: 'appTitle', desc: '', args: []);
   }
 
-  /// `Largest platform for certified lawyers in Egypt`
+  /// `The largest platform for certified lawyers in Egypt`
   String get slogan {
     return Intl.message(
-      'Largest platform for certified lawyers in Egypt',
+      'The largest platform for certified lawyers in Egypt',
       name: 'slogan',
       desc: '',
       args: [],
@@ -114,9 +114,14 @@ class S {
     );
   }
 
-  /// `Enter Email`
+  /// `Enter email address`
   String get enterEmail {
-    return Intl.message('Enter Email', name: 'enterEmail', desc: '', args: []);
+    return Intl.message(
+      'Enter email address',
+      name: 'enterEmail',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Password`
@@ -124,10 +129,10 @@ class S {
     return Intl.message('Password', name: 'password', desc: '', args: []);
   }
 
-  /// `Enter Password`
+  /// `Enter password`
   String get enterPassword {
     return Intl.message(
-      'Enter Password',
+      'Enter password',
       name: 'enterPassword',
       desc: '',
       args: [],
@@ -144,9 +149,9 @@ class S {
     );
   }
 
-  /// `OR`
+  /// `Or`
   String get or {
-    return Intl.message('OR', name: 'or', desc: '', args: []);
+    return Intl.message('Or', name: 'or', desc: '', args: []);
   }
 
   /// `Sign up with`
@@ -154,9 +159,9 @@ class S {
     return Intl.message('Sign up with', name: 'signUpWith', desc: '', args: []);
   }
 
-  /// `Sign In with`
+  /// `Sign in with`
   String get signInWith {
-    return Intl.message('Sign In with', name: 'signInWith', desc: '', args: []);
+    return Intl.message('Sign in with', name: 'signInWith', desc: '', args: []);
   }
 
   /// `Google`
@@ -184,10 +189,10 @@ class S {
     return Intl.message('Login', name: 'login', desc: '', args: []);
   }
 
-  /// `Please sign in to continue`
+  /// `Sign in to continue`
   String get loginSubtitle {
     return Intl.message(
-      'Please sign in to continue',
+      'Sign in to continue',
       name: 'loginSubtitle',
       desc: '',
       args: [],
@@ -212,6 +217,166 @@ class S {
       desc: '',
       args: [],
     );
+  }
+
+  /// `Home`
+  String get home {
+    return Intl.message('Home', name: 'home', desc: '', args: []);
+  }
+
+  /// `My Reservations`
+  String get myReservations {
+    return Intl.message(
+      'My Reservations',
+      name: 'myReservations',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Profile`
+  String get profile {
+    return Intl.message('Profile', name: 'profile', desc: '', args: []);
+  }
+
+  /// `Search for a lawyer or case...`
+  String get searchHint {
+    return Intl.message(
+      'Search for a lawyer or case...',
+      name: 'searchHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `All`
+  String get categoriesAll {
+    return Intl.message('All', name: 'categoriesAll', desc: '', args: []);
+  }
+
+  /// `Family Cases`
+  String get categoriesFamily {
+    return Intl.message(
+      'Family Cases',
+      name: 'categoriesFamily',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Criminal Cases`
+  String get categoriesCriminal {
+    return Intl.message(
+      'Criminal Cases',
+      name: 'categoriesCriminal',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Corporate Cases`
+  String get categoriesCorporate {
+    return Intl.message(
+      'Corporate Cases',
+      name: 'categoriesCorporate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Civil Cases`
+  String get categoriesCivil {
+    return Intl.message(
+      'Civil Cases',
+      name: 'categoriesCivil',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Compensation Cases`
+  String get categoriesCompensation {
+    return Intl.message(
+      'Compensation Cases',
+      name: 'categoriesCompensation',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Labor Cases`
+  String get categoriesLabor {
+    return Intl.message(
+      'Labor Cases',
+      name: 'categoriesLabor',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Civil • Criminal • Commercial`
+  String get civilCriminalCommercial {
+    return Intl.message(
+      'Civil • Criminal • Commercial',
+      name: 'civilCriminalCommercial',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Experienced lawyer specializing in civil, criminal, and commercial law with over 15 years of practice`
+  String get lawyerDescription {
+    return Intl.message(
+      'Experienced lawyer specializing in civil, criminal, and commercial law with over 15 years of practice',
+      name: 'lawyerDescription',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `View Profile`
+  String get viewProfile {
+    return Intl.message(
+      'View Profile',
+      name: 'viewProfile',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Welcome back,`
+  String get welcome {
+    return Intl.message('Welcome back,', name: 'welcome', desc: '', args: []);
+  }
+
+  /// `Edit Profile`
+  String get editProfile {
+    return Intl.message(
+      'Edit Profile',
+      name: 'editProfile',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Language`
+  String get language {
+    return Intl.message('Language', name: 'language', desc: '', args: []);
+  }
+
+  /// `Logout`
+  String get logout {
+    return Intl.message('Logout', name: 'logout', desc: '', args: []);
+  }
+
+  /// `EN`
+  String get english {
+    return Intl.message('EN', name: 'english', desc: '', args: []);
+  }
+
+  /// `AR`
+  String get arabic {
+    return Intl.message('AR', name: 'arabic', desc: '', args: []);
   }
 }
 
