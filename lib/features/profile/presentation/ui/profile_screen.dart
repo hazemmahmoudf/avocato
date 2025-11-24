@@ -48,7 +48,7 @@ class ProfileScreen extends StatelessWidget {
                     ),
                     SizedBox(height: 30.h),
                     CardProfile(icon: Icons.edit, title: S.of(context).editProfile),
-                    CardProfile(icon: Icons.language, title: S.of(context).language,widget: true,),
+                    CardProfile(icon: Icons.language, title: S.of(context).language,showToggle: true,),
                     CardProfile(icon: Icons.logout, title: S.of(context).logout),
 
                   ],
